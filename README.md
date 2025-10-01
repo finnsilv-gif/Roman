@@ -1,1 +1,31 @@
-# Roman
+### HOLA 👋
+ 
+<h2>Soy Roman.</h2>
+ 
+<h3> 💻 &nbsp; mas sobre mi  </h3>
+ 
+-  &nbsp; soy un estudiante de la carrera de Tics, en la universidad del TECNM de Reynosa Tamaulipas 
+- 🎓 &nbsp; EStudie en la preparatoria ITACE, llevando el taller de programacion, busco aprender mas acerca de la programacion y poder mejorar como futro programador 
+ 
+ 
+<h3> 🛠 &nbsp;estadisticas tecnicas</h3>
+ 
+- 🌐 &nbsp;
+  ![HTML](https://img.shields.io/badge/-HTML-333333?style=flat&logo=HTML5)
+  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
+  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
+- 🔧 &nbsp;
+  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&…
+ 
+ 
+<p align="center">
+<a href="https://github.com/RomanSilvestre-rgb">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=RomanSilvestre-rgb&show_icons=true&the… />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RomanSilvestre-rgb&layout=compa…
+</a>
+</p>
+ 
+ 
+<h3> 🤝🏻 &nbsp;Connect with Me </h3>
+ 
