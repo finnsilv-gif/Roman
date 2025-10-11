@@ -17,6 +17,7 @@
   ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
  
  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ewobfnzljq43vzatzwoi3rpfe4&cover_image=true&theme=natemoo-re&show_offline=true&background_color=3c3939&interchange=false&profanity=false&bar_color=3d1b9d&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31ewobfnzljq43vzatzwoi3rpfe4&redirect=true)
+
  ![Chiste de Dev](https://readme-jokes.vercel.app/api)
  
 <p align="center">
