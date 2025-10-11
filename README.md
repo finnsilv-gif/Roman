@@ -7,7 +7,7 @@
 -  &nbsp; soy un estudiante de la carrera de Tics, en la universidad del TECNM de Reynosa Tamaulipas 
 - 🎓 &nbsp; EStudie en la preparatoria ITACE, llevando el taller de programacion, busco aprender mas acerca de la programacion y poder mejorar como futro programador
   
- ![GIF de Codificación](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fgu%2Fview%2Fhollow-knight-dance-hollow-knight-hornet-gif-13339899042600380709&psig=AOvVaw1cOJnbVVbR2k_33jz36nrx&ust=1760255454024000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMjHu-zhm5ADFQAAAAAdAAAAABAV)
+ ![GIF de Codificación]([[(https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fgu%2Fview%2Fhollow-knight-dance-hollow-knight-hornet-gif-13339899042600380709&psig=AOvVaw1cOJnbVVbR2k_33jz36nrx&ust=1760255454024000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMjHu-zhm5ADFQAAAAAdAAAAABAV)]].gif)
  
 <h3> 🛠 &nbsp;estadisticas tecnicas</h3>
  
